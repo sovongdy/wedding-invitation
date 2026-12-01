@@ -1,0 +1,17 @@
+@keyframes note-spin { to { transform: rotate(360deg); } }
+.spinning { animation: note-spin 12s linear infinite; }
+@keyframes ornament-reveal { from { clip-path: inset(0 45%); } to { clip-path: inset(0); } }
+.ornament-reveal { animation: ornament-reveal 1s ease-out both; }
+.drawn-lotus { width: 100%; display: block; }
+.drawn-lotus path { stroke-dasharray: 1; animation: draw-lotus 1.35s ease-out both; }
+@keyframes draw-lotus { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.cover-open { position: relative; overflow: hidden; }
+.cover-open::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, #c5a05938 50%, transparent 65%);
+  animation: cover-shimmer 2.2s 1.2s ease-in-out both;
+}
+@keyframes cover-shimmer { from { transform: translateX(-110%); } to { transform: translateX(110%); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <path id="petal" d="M0-34C3-28 10-25 10-19c0 4-2 7-5 9 1-5-3-7-4-3L0-9l-1-4c-1-4-5-2-4 3-3-2-5-5-5-9 0-6 7-9 10-15Z"/>
+    <path id="curl" d="M12-21c5 0 9 4 9 8 0 5-5 8-8 5-2-2-1-5 2-5 1 0 2 1 1 2 4-2 1-7-4-10Z"/>
+    <g id="motif" fill="#895322">
+      <circle r="8"/>
+      <use href="#petal"/><use href="#petal" transform="rotate(90)"/>
+      <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(270)"/>
+      <use href="#curl"/><use href="#curl" transform="rotate(90)"/>
+      <use href="#curl" transform="rotate(180)"/><use href="#curl" transform="rotate(270)"/>
+    </g>
+  </defs>
+  <use href="#motif" x="60" y="60"/>
+  <use href="#motif"/><use href="#motif" x="120"/>
+  <use href="#motif" y="120"/><use href="#motif" x="120" y="120"/>
+</svg>

@@ -1,0 +1,20 @@
+@theme {
+  --color-royal-gold: #c5a059;
+  --color-antique-gold: #b38b43;
+  --color-dark-gold: #8b6836;
+  --color-ivory: #fcf8ef;
+  --color-champagne: #f0e3cc;
+  --color-warm-brown: #654b32;
+  --color-wedding-text: #3d3024;
+  --color-wine: #451823;
+}
+:root {
+  --gold: var(--color-royal-gold);
+  --antique: var(--color-antique-gold);
+  --dark-gold: var(--color-dark-gold);
+  --ivory: var(--color-ivory);
+  --champagne: var(--color-champagne);
+  --brown: var(--color-warm-brown);
+  --ink: var(--color-wedding-text);
+  --wine: var(--color-wine);
+}
