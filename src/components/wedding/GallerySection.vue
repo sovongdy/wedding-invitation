@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { ChevronLeft, ChevronRight, X } from 'lucide-vue-next'
+import { ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-vue-next'
 import { wedding } from '../../data/wedding'
 import SectionTitle from '../common/SectionTitle.vue'
 import WeddingPhoto from '../common/WeddingPhoto.vue'
@@ -26,12 +26,16 @@ function swipe(event: TouchEvent) {
 }
 </script>
 <template>
-  <section v-if="photos.length" class="section gallery">
+  <section v-if="photos.length" class="section gallery" aria-labelledby="gallery-title">
     <SectionTitle id="gallery-title" title="កម្រងរូបភាពអនុស្សាវរីយ៍" english="Pre-Wedding Gallery" />
-    <div class="masonry">
-      <figure v-for="(item, index) in photos" :key="index" data-reveal>
-        <button type="button" :aria-label="item.alt || item.caption || `រូបភាព ${index + 1}`" @click="open(index, $event)"><WeddingPhoto :photo="item" /></button>
-        <figcaption v-if="item.caption">{{ item.caption }}</figcaption>
+    <div class="gallery-collage" :class="{ 'gallery-collage-featured': photos.length >= 6 }" data-reveal>
+      <figure v-for="(item, index) in photos" :key="index" class="gallery-tile">
+        <button type="button" class="gallery-photo-button" aria-haspopup="dialog"
+          :aria-label="`មើលរូបភាព៖ ${item.alt || item.caption || index + 1}`" @click="open(index, $event)">
+          <WeddingPhoto :photo="item" />
+          <span class="gallery-expand" aria-hidden="true"><Maximize2 :size="17" /></span>
+        </button>
+        <figcaption v-if="item.caption" class="gallery-caption">{{ item.caption }}</figcaption>
       </figure>
     </div>
     <dialog ref="dialog" class="lightbox" aria-labelledby="gallery-title"
