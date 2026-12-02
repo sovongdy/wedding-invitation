@@ -27,7 +27,7 @@ function swipe(event: TouchEvent) {
 </script>
 <template>
   <section v-if="photos.length" class="section gallery" aria-labelledby="gallery-title">
-    <SectionTitle id="gallery-title" title="កម្រងរូបភាពអនុស្សាវរីយ៍" english="Pre-Wedding Gallery" />
+    <SectionTitle id="gallery-title" title="កម្រងរូបភាពអនុស្សាវរីយ៍"/>
     <div class="gallery-collage" :class="{ 'gallery-collage-featured': photos.length >= 6 }" data-reveal>
       <figure v-for="(item, index) in photos" :key="index" class="gallery-tile">
         <button type="button" class="gallery-photo-button" aria-haspopup="dialog"

@@ -31,7 +31,7 @@ async function share() {
   <footer class="closing">
     <RoyalFrame>
       <KhmerOrnament type="lotus" size="4.8rem" />
-      <SectionTitle title="សេចក្តីថ្លែងអំណរគុណ" english="With Love" />
+      <SectionTitle title="សេចក្តីថ្លែងអំណរគុណ"/>
       <p class="closing-message">{{ wedding.thankYou }}</p>
       <section class="closing-apology" aria-labelledby="closing-apology-title">
         <h3 id="closing-apology-title">លិខិតសូមអភ័យទោស</h3>

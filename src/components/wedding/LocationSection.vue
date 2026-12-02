@@ -7,7 +7,7 @@ const { venue } = wedding
 </script>
 <template>
   <section class="section location" data-reveal>
-    <SectionTitle title="ទីតាំងកម្មវិធី" english="The Venue" />
+    <SectionTitle title="ទីតាំងកម្មវិធី"/>
     <div class="venue-card" :class="{ 'venue-card-photo': venue.photo }">
       <WeddingPhoto v-if="venue.photo" :photo="venue.photo" />
       <MapPin class="venue-icon" :size="32" :stroke-width="1.3" aria-hidden="true" />
