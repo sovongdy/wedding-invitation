@@ -9,7 +9,7 @@ const labels = ['ថ្ងៃ', 'ម៉ោង', 'នាទី', 'វិនាទ
 </script>
 <template>
   <section class="section countdown" data-reveal>
-    <SectionTitle title="រាប់ថយក្រោយថ្ងៃមង្គល" english="Until We Say I Do" />
+    <SectionTitle title="រាប់ថយក្រោយថ្ងៃមង្គល"/>
     <div class="clock" role="timer" v-if="remaining">
       <div v-for="(item, index) in units" :key="index">
         <strong>{{ khmerNumbers(String(item).padStart(2, '0')) }}</strong><span>{{ labels[index] }}</span>

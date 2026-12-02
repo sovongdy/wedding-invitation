@@ -22,7 +22,6 @@ defineEmits<{ open: [withMusic: boolean] }>()
         </p>
       </RoyalFrame>
       <div class="cover-inner">
-        <p class="eyebrow cover-eyebrow" lang="en">Wedding Invitation</p>
         <h1 id="cover-title">{{ wedding.title }}</h1>
         <KhmerOrnament type="divider" size="8rem" class="cover-divider" animated />
         <time :datetime="wedding.date" class="cover-date">{{ khmerDate(wedding.date) }}</time>
@@ -35,7 +34,6 @@ defineEmits<{ open: [withMusic: boolean] }>()
           </div>
         </div>
         <button type="button" class="button cover-open" @click="$emit('open', true)"><MailOpen :size="19" aria-hidden="true" />បើកធៀបអញ្ជើញ</button>
-        <button type="button" class="skip" @click="$emit('open', false)">រំលងគម្រប</button>
       </div>
     </div>
   </main>

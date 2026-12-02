@@ -9,7 +9,6 @@ import WeddingPhoto from '../common/WeddingPhoto.vue'
 <template>
   <section class="hero" aria-labelledby="invitation-top">
     <div class="hero-copy" data-reveal>
-      <p class="eyebrow" lang="en">The Wedding of</p>
       <h1 id="invitation-top" class="hero-names" tabindex="-1">
         <span>{{ wedding.groom.name }}</span>
         <img src="/assets/kbach/wedding-rings.svg" alt="និង" width="64" height="42">

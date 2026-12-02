@@ -10,7 +10,7 @@ defineProps<{ guest: string }>()
   <section id="letter" class="section letter" data-reveal>
     <RoyalFrame class="invite-panel">
       <FamilySection />
-      <SectionTitle title="មានកិត្តិយសសូមគោរពអញ្ជើញ" english="The Invitation" />
+      <SectionTitle title="មានកិត្តិយសសូមគោរពអញ្ជើញ"/>
       <p v-if="guest" class="guest-name" dir="auto">{{ guest }}</p>
       <p>{{ wedding.invitation }}</p>
       <div class="letter-couple">

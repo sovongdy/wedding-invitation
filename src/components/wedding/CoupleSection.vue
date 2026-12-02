@@ -10,7 +10,7 @@ const people = [
 </script>
 <template>
   <section class="section couple">
-    <SectionTitle title="គូស្វាមីភរិយា" english="The Bride & Groom" />
+    <SectionTitle title="គូរស្វាមីភរិយា"/>
     <div class="couple-grid">
       <figure v-for="{ person, role } in people" :key="role" data-reveal>
         <div class="portrait"><WeddingPhoto :photo="person.portrait" /></div>

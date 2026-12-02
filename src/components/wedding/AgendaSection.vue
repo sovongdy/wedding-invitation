@@ -22,7 +22,7 @@ const icons = {
   <section v-if="agenda.length" class="section agenda" aria-labelledby="agenda-title">
     <RoyalFrame class="agenda-panel" data-reveal>
       <KhmerOrnament type="kbach-khmer-15" size="4.25rem" class="agenda-crest" animated />
-      <SectionTitle id="agenda-title" title="កម្មវិធីសិរីមង្គលអាពាហ៍ពិពាហ៍" english="Ceremony Schedule" />
+      <SectionTitle id="agenda-title" title="កម្មវិធីសិរីមង្គលអាពាហ៍ពិពាហ៍"/>
       <ol class="agenda-list" role="list">
         <li v-for="(item, index) in agenda" :key="index" class="agenda-row">
           <div class="agenda-marker" aria-hidden="true">
