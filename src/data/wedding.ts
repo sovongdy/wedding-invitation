@@ -49,7 +49,7 @@ export const wedding: Wedding = {
   music: { volume: 0.35, playOnOpen: false },
   rsvp: {},
   social: {
-    domain: 'https://wedding.moun.live',
+    domain: 'https://dyteywedding.moun.live',
     description: 'សូមគោរពអញ្ជើញចូលរួមពិធីសិរីមង្គលអាពាហ៍ពិពាហ៍ សុវ៉ង់ឌី និង វត្តី នៅ PH Grand Hall។',
     image: '/assets/images/social.png',
     imageAlt: 'ធៀបអាពាហ៍ពិពាហ៍ សុវ៉ង់ឌី និង វត្តី',

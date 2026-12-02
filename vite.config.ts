@@ -10,6 +10,7 @@ const title = `${wedding.title} ${wedding.groom.name} និង ${wedding.bride.
 const image = new URL(social.image, social.domain).href
 
 export default defineConfig({
+  build: { rollupOptions: { input: ['index.html', 'guest-links.html'] } },
   plugins: [vue(), tailwind(), {
     name: 'wedding-metadata',
     transformIndexHtml(html) {

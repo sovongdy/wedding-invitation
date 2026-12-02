@@ -33,7 +33,7 @@ Edit `src/data/wedding.ts`. Review the sample Khmer invitation and closing text 
 | Music | Put approved or licensed audio in `public/assets/music/` and set `music.src`, `volume` (0–1) and `playOnOpen`. The first play requires a guest action. |
 | Social preview | Set `social.domain`, `description`, `image`, and `imageAlt`. Replace the bundled 1200×630 PNG with approved artwork if desired. Vite emits crawler-readable metadata in the HTML. |
 
-To create a personalized URL, use `new URLSearchParams({ guest: 'ឈ្មោះភ្ញៀវ' }).toString()` and append it after `?`. Example structure `https://wedding.moun.live/?guest=GuestName`. Guest names are rendered as text. Use names only and omit phone numbers or other private details. The site's Share button always uses the generic URL.
+To create a personalized URL, use `new URLSearchParams({ guest: 'ឈ្មោះភ្ញៀវ' }).toString()` and append it after `?`. Example structure `https://dyteywedding.moun.live/?guest=GuestName`. Guest names are rendered as text. Use names only and omit phone numbers or other private details. The site's Share button always uses the generic URL.
 
 ## Ornaments and fonts
 
@@ -45,7 +45,7 @@ The Google Fonts stylesheet and font hierarchy live in `src/styles/main.css` and
 
 1. Push the project to a Git repository and import it into Vercel. Select Vite and Node.js 24. The checked-in `vercel.json` sets the build command and `dist` output.
 2. If using the RSVP environment variable, add it in Vercel's environment settings before building and deploy again after any change.
-3. Confirm the Vercel preview works. Add `wedding.moun.live` in the Vercel project's Domains settings.
+3. Confirm the Vercel preview works. Add `dyteywedding.moun.live` in the Vercel project's Domains settings.
 4. In Cloudflare DNS for `moun.live`, create the record Vercel specifies for `wedding` as DNS only. Add any ownership verification record Vercel requests. Confirm verification and HTTPS in Vercel before sharing. [Vercel custom domain guide](https://vercel.com/docs/domains/set-up-custom-domain)
 5. On the live domain, check messaging-app previews, the map listing, real RSVP receipt, payment destination and music playback where configured.
 

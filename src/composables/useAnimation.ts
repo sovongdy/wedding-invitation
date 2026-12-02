@@ -19,7 +19,7 @@ export function useAnimation(opened: Ref<boolean>) {
       if (scroll) gsap.registerPlugin(scroll.ScrollTrigger)
       context = gsap.context(() => {
         if (!opened.value) {
-          gsap.from('.cover-top, .cover-eyebrow, #cover-title, .cover-names, .cover-date, .cover-open', {
+          gsap.from('.cover-top, .cover-eyebrow, #cover-title, .cover-names, .cover-date, .cover-guest, .cover-open', {
             opacity: 0, y: 10, duration: 0.65, stagger: 0.075, clearProps: 'all',
           })
           gsap.from('.cover-card .frame-corner', { opacity: 0, duration: 1, stagger: 0.08, clearProps: 'all' })
