@@ -209,14 +209,15 @@ img { display: block; max-width: 100%; }
   grid-row: span 2; display: grid; place-items: center; width: 2.25rem; aspect-ratio: 1;
   border: 1px solid var(--gold); border-radius: 50%; background: var(--wine); color: var(--gold);
 }
-.agenda-row time { color: var(--brown); font-size: .9rem; font-weight: 700; }
-.agenda-event h3 { color: var(--wine); font-family: var(--body); font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 700; }
+.agenda-row time, .agenda-event h3 { font-family: var(--names); font-weight: 400; }
+.agenda-row time { color: var(--brown); font-size: .80rem; }
+.agenda-event h3 { color: var(--wine); font-size: clamp(.89rem, 1.4vw, 0.6rem); }
 .agenda-event p { margin-top: .2rem; }
 .agenda-footer { margin-top: 1.05rem; }
 @media (min-width: 48rem) {
   .agenda-row { grid-template-columns: auto minmax(9rem, .7fr) minmax(0, 1.65fr); padding: .88rem .55rem; }
   .agenda-marker { grid-row: auto; width: 2.65rem; }
-  .agenda-row time { font-size: 1rem; }
+  .agenda-row time { font-size: .89rem; }
   .agenda-event { border-inline-start: 1px solid #c5a05960; padding-inline-start: 1.15rem; }
 }
 
