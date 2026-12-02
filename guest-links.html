@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Wedding Guest Links</title>
+</head>
+<body>
+  <main class="guest-links">
+    <h1>Create a guest link</h1>
+    <form id="guest-form">
+      <label for="guest-name">Guest name</label>
+      <input id="guest-name" dir="auto" maxlength="120" required>
+      <button type="submit" class="button">Create link</button>
+    </form>
+    <section id="guest-result" hidden>
+      <label for="invitation-link">Invitation link</label>
+      <input id="invitation-link" readonly>
+      <div class="guest-link-actions">
+        <button type="button" id="copy-link" class="button">Copy link</button>
+        <a id="preview-link" class="button outline" target="_blank" rel="noopener noreferrer">Open invitation</a>
+      </div>
+      <p id="copy-status" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="/src/guestLinks.ts"></script>
+</body>
+</html>

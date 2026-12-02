@@ -1,0 +1,12 @@
+.guest-links {
+  width: min(100% - 2rem, 31rem); margin: clamp(2rem, 10vh, 6rem) auto;
+  padding: clamp(1rem, 5vw, 2rem); border: 1px solid var(--gold);
+}
+.guest-links h1 { margin-bottom: 1rem; color: var(--wine); font-family: var(--serif); font-size: 1.7rem; }
+.guest-links label { display: block; margin-bottom: .25rem; }
+.guest-links input {
+  width: 100%; min-height: 46px; margin-bottom: .75rem; padding: .4rem .65rem;
+  color: var(--ink); background: white; border: 1px solid var(--dark-gold);
+}
+.guest-links section { margin-top: 1.15rem; }
+.guest-link-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
