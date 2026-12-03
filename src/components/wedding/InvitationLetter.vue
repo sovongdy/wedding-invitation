@@ -11,7 +11,6 @@ defineProps<{ guest: string }>()
     <RoyalFrame class="invite-panel">
       <FamilySection />
       <SectionTitle title="មានកិត្តិយសសូមគោរពអញ្ជើញ"/>
-      <p v-if="guest" class="guest-name" dir="auto">{{ guest }}</p>
       <p>{{ wedding.invitation }}</p>
       <div class="letter-couple">
         <div><p>កូនប្រុសនាម</p><h3>{{ wedding.groom.name }}</h3></div>
