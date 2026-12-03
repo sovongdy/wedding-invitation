@@ -14,7 +14,7 @@ const people = [
     <div class="couple-grid">
       <figure v-for="{ person, role } in people" :key="role" data-reveal>
         <div class="portrait"><WeddingPhoto :photo="person.portrait" /></div>
-        <figcaption><p>{{ role }}</p><h3>{{ person.name }}</h3><p class="latin" lang="en">{{ person.latin }}</p></figcaption>
+        <figcaption><p class="discription">{{ role }}</p><h3>{{ person.name }}</h3></figcaption>
       </figure>
       <KhmerOrnament type="lotus" class="couple-lotus" size="3.4rem" />
     </div>

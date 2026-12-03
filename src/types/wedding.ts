@@ -8,7 +8,8 @@ export interface Photo {
 export interface Person {
   name: string
   latin: string
-  parents: string[]
+  parent: string[]
+  title: string[]
   portrait?: Photo
 }
 export type CeremonyIcon = 'procession' | 'breakfast' | 'rings' | 'blessing' | 'haircut' | 'wrist-tying' | 'lunch' | 'reception'

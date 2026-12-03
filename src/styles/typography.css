@@ -13,3 +13,4 @@ h3 { line-height: 1.8; }
 .latin, .monogram { font-family: var(--serif); }
 .latin { font-style: italic; }
 .quotation { font-family: "Noto Serif Khmer", serif; }
+.discription{ font-family: "Noto Serif Khmer", serif; font-size: small;}

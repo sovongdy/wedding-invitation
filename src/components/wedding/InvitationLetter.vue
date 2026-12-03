@@ -11,13 +11,13 @@ defineProps<{ guest: string }>()
     <RoyalFrame class="invite-panel">
       <FamilySection />
       <SectionTitle title="មានកិត្តិយសសូមគោរពអញ្ជើញ"/>
-      <p>{{ wedding.invitation }}</p>
+      <p class="quotation">{{ wedding.invitation }}</p>
       <div class="letter-couple">
-        <div><p>កូនប្រុសនាម</p><h3>{{ wedding.groom.name }}</h3></div>
+        <div><p class="discription">កូនប្រុសនាម</p><h3>{{ wedding.groom.name }}</h3></div>
         <img src="/assets/kbach/wedding-rings.svg" alt="និង" width="64" height="42">
-        <div><p>កូនស្រីនាម</p><h3>{{ wedding.bride.name }}</h3></div>
+        <div><p class="discription">កូនស្រីនាម</p><h3>{{ wedding.bride.name }}</h3></div>
       </div>
-      <p class="letter-details">
+      <p class="letter-details quotation">
         ពិធីសិរីមង្គលនឹងប្រព្រឹត្តទៅនៅ​​ 
         <time :datetime="`${wedding.date}T${wedding.time}`">{{ khmerDate(wedding.date) }} · {{ invitationTime(wedding.time) }}</time><br>
         នៅ <span lang="en">{{ wedding.venue.name }}</span> {{ wedding.venue.address }}

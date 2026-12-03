@@ -32,11 +32,11 @@ async function share() {
     <RoyalFrame>
       <KhmerOrnament type="lotus" size="4.8rem" />
       <SectionTitle title="សេចក្តីថ្លែងអំណរគុណ"/>
-      <p class="closing-message">{{ wedding.thankYou }}</p>
+      <p class="closing-message quotation">{{ wedding.thankYou }}</p>
       <section class="closing-apology" aria-labelledby="closing-apology-title">
         <h3 id="closing-apology-title">លិខិតសូមអភ័យទោស</h3>
         <KhmerOrnament type="divider" size="min(9rem, 65%)" />
-        <p class="closing-message">{{ wedding.closingApology }}</p>
+        <p class="closing-message quotation">{{ wedding.closingApology }}</p>
       </section>
       <WeddingPhoto v-if="wedding.closingPhoto" :photo="wedding.closingPhoto" />
       <div class="actions"><button class="button" @click="share"><Share2 :size="18" />ចែករំលែកធៀប</button><BackToTop /></div>

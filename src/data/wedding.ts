@@ -2,11 +2,11 @@ import type { Wedding } from '../types/wedding.ts'
 
 export const wedding: Wedding = {
   groom: {
-    name: 'មួន សុវ៉ង់ឌី', latin: 'Sovongdy', parents: ['លោក ទុយ​ សុភាត់', 'លោកស្រី ប៊ូ បូរី'],
+    name: 'មួន សុវ៉ង់ឌី', latin: 'Sovongdy', parent: ['ទុយ​ សុភាត់', 'ប៊ូ បូរី'], title:['លោក','លោកស្រី'],
     portrait: { src: '/assets/images/couple/groom.jpg', alt: 'រូបថតកូនប្រុស មួន សុវ៉ង់ឌី', width: 626, height: 960 },
   },
   bride: {
-    name: 'ស៊ី សុគន្ធវត្តី', latin: 'Sokunvotey', parents: ['លោក​ ស៊ី នួន', 'លោកស្រី ផាត់ សុគន្ធ'],
+    name: 'ស៊ី សុគន្ធវត្តី', latin: 'Sokunvotey', parent: ['ស៊ី នួន', 'ផាត់ សុគន្ធ'],title:['លោក','លោកស្រី'],
     portrait: { src: '/assets/images/couple/bride.jpg', alt: 'រូបថតកូនស្រី ស៊ី សុគន្ធវត្តី', width: 736, height: 1104 },
   },
   title: 'សិរីមង្គលអាពាហ៍ពិពាហ៍',

@@ -171,10 +171,12 @@ img { display: block; max-width: 100%; }
 .family-grid {
   display: grid; row-gap: .75rem; column-gap: clamp(1.5rem, 8vw, 5rem); margin-bottom: 1.4rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+  text-align: start;
 }
-.family-grid h3 { color: var(--brown); font-size: .85rem; margin-bottom: .3rem; }
+.family-bride { justify-self: end; }
 .family-grid p, .family-grid p + p { margin: 0; }
-.family-grid p { color: var(--wine); font-weight: 700; }
+.family-grid p { color: var(--wine); font-family: var(--names); font-weight: 400; }
+.family-title { font-family: "Noto Serif Khmer", var(--serif); }
 .couple-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); position: relative; gap: clamp(.8rem, 8vw, 7rem); max-width: 49rem; margin-inline: auto; }
 .portrait { border: 1px solid var(--gold); padding: .32rem; border-radius: 48% 48% 0 0 / 31% 31% 0 0; overflow: hidden; }
 .portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: inherit; }
