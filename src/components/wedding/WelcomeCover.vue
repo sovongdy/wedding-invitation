@@ -11,10 +11,10 @@ defineEmits<{ open: [withMusic: boolean] }>()
   <main class="welcome" aria-labelledby="cover-title">
     <div class="cover-card">
       <RoyalFrame class="cover-name-panel">
-        <div class="cover-top" aria-hidden="true">
+        <!-- <div class="cover-top" aria-hidden="true">
           <KhmerOrnament type="lotus" size="4.5rem" animated />
           <span class="monogram" lang="en">{{ wedding.monogram }}</span>
-        </div>
+        </div> -->
         <p class="cover-names">
           <span>{{ wedding.groom.name }}</span>
           <img src="/assets/kbach/wedding-rings.svg" width="64" height="42" alt="និង">
