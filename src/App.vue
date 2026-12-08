@@ -50,8 +50,10 @@ function open(withMusic: boolean) {
       <GallerySection />
       <LocationSection />
       <CountdownSection />
-      <GiftSection />
-      <RSVPSection :guest="guest" />
+      <div class="guest-actions">
+        <GiftSection />
+        <RSVPSection :guest="guest" />
+      </div>
     </main>
     <ThankYouSection />
     <MusicPlayer v-if="wedding.music.src" :playing="music.playing.value" :error="music.error.value" @toggle="music.toggle" />

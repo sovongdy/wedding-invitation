@@ -39,8 +39,8 @@ async function submit(event: SubmitEvent) {
 onUnmounted(() => controller?.abort())
 </script>
 <template>
-  <section v-if="endpoint || wedding.contact" class="section rsvp" data-reveal>
-    <SectionTitle title="បញ្ជាក់ការចូលរួម" english="RSVP" />
+  <section v-if="endpoint || wedding.contact" class="guest-panel rsvp" aria-labelledby="rsvp-title" data-reveal>
+    <SectionTitle id="rsvp-title" title="បញ្ជាក់ការចូលរួម"/>
     <form v-if="endpoint" @submit.prevent="submit" :aria-busy="status === 'loading'">
       <fieldset :disabled="status === 'loading' || status === 'success'">
         <label for="rsvp-name">ឈ្មោះភ្ញៀវ</label>

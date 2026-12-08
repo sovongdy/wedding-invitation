@@ -288,16 +288,29 @@ address { font-style: normal; }
 .venue-map { display: block; width: min(100%, 46rem); aspect-ratio: 4 / 3; border: 0; margin: 1rem auto 0; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: start; gap: .65rem; margin-top: 1rem; }
 .copy-control span { display: block; margin-top: .2rem; }
-.gift-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.guest-actions {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: clamp(1rem, 3vw, 2rem); width: min(100% - 2rem, 68rem); margin-inline: auto;
+}
+.guest-actions:has(> section) { padding-block: clamp(2rem, 6vw, 4.5rem); }
+.guest-panel {
+  min-width: 0; padding: clamp(.9rem, 3vw, 2rem); text-align: center;
+  border: 1px solid var(--gold); background: var(--ivory);
+}
+.guest-panel .section-title { margin-bottom: 1.2rem; }
+.guest-panel .section-title h2 { font-size: clamp(1rem, 2.4vw, 1.45rem); }
+.gift-panel { display: flex; flex-direction: column; }
+.gift-grid { display: grid; flex: 1; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; }
 .gift-grid article {
   display: grid; align-content: center; text-align: center;
-  min-height: clamp(20rem, 44vw, 29rem);
+  min-height: clamp(20rem, 45vw, 26rem);
   border: 1px solid var(--gold); padding: clamp(1.25rem, 4vw, 2.5rem) 1rem;
   color: var(--ivory); background-color: var(--wine);
-  background-image: linear-gradient(180deg, #210e15db, #210e156b 48%, #210e151a 76%), url('/assets/images/qr/gift-background.webp');
-  background-position: center, center 76%; background-size: cover; background-repeat: no-repeat;
+  background-image: linear-gradient(180deg, #210e1533, #210e15bf 55%, #210e15d9), url('/assets/images/qr/gift-background.webp');
+  background-position: center, center 72%; background-size: cover; background-repeat: no-repeat;
 }
-.gift-grid article h3 { color: var(--champagne); }
+.gift-holder { color: var(--ivory); font: 400 clamp(1.25rem, 3vw, 1.8rem)/1.5 var(--serif); }
+.gift-account { color: var(--champagne); }
 .gift-grid .outline { color: var(--ivory); border-color: var(--gold); background: var(--wine); }
 .gift-grid .outline:hover { color: var(--wine); background: var(--champagne); }
 .gift-grid :focus-visible { outline-color: var(--champagne); }

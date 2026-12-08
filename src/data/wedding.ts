@@ -49,7 +49,7 @@ export const wedding: Wedding = {
     { bank: 'KHQR', holder: 'Si Sokunvotey',account: '000 391 889', qr: '/assets/images/qr/qr.jpg' },
   ],
   music: { volume: 0.35, playOnOpen: false },
-  rsvp: {},
+  rsvp: { endpoint: 'https://formspree.io/f/xpprwywa' },
   social: {
     domain: 'https://dyteywedding.moun.live',
     description: 'សូមគោរពអញ្ជើញចូលរួមពិធីសិរីមង្គលអាពាហ៍ពិពាហ៍ សុវ៉ង់ឌី និង វត្តី នៅ PH Grand Hall។',

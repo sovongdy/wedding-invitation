@@ -59,11 +59,12 @@ function closeQr() {
 onUnmounted(() => qrRequest?.abort())
 </script>
 <template>
-  <section v-if="gifts.length" class="section" data-reveal>
-    <SectionTitle title="ចំណងដៃអាពាហ៍ពិពាហ៍"/>
+  <section v-if="gifts.length" class="guest-panel gift-panel" aria-labelledby="gift-title" data-reveal>
+    <SectionTitle id="gift-title" title="ចំណងដៃអាពាហ៍ពិពាហ៍"/>
     <div class="gift-grid">
       <article v-for="(gift, index) in gifts" :key="index">
-        <p v-if="gift.account">{{ gift.holder }} | <bdi>{{ gift.account }}</bdi></p>
+        <p class="quotation">វត្តមានរបស់លោកអ្នកជាកិត្តិយសដ៏ឧត្តុង្គឧត្តមចំពោះយើងខ្ញុំ។ សូមជូនពរលោកអ្នក និងក្រុមគ្រួសារ ឱ្យជួបប្រទះតែសេចក្តីសុខ សុភមង្គល និងសំណាងល្អជានិច្ច។</p>
+        <br>
         <div class="actions">
           <CopyButton v-if="gift.account" :value="gift.account" label="ចម្លងគណនី" />
           <button v-if="gift.qr" class="button outline" @click="openQr(gift.qr, $event)"><QrCode :size="18" />បង្ហាញ QR</button>
