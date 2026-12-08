@@ -45,7 +45,9 @@ export const wedding: Wedding = {
     { src: '/assets/images/gallery/2.jpg', alt: 'រូបថតមុនពិធីអាពាហ៍ពិពាហ៍ ទី២', width: 640, height: 960 },
     { src: '/assets/images/gallery/3.jpg', alt: 'រូបថតមុនពិធីអាពាហ៍ពិពាហ៍ ទី៣', width: 800, height: 1200 },
   ],
-  gifts: [],
+  gifts: [
+    { bank: 'KHQR', holder: 'Si Sokunvotey',account: '000 391 889', qr: '/assets/images/qr/qr.jpg' },
+  ],
   music: { volume: 0.35, playOnOpen: false },
   rsvp: {},
   social: {

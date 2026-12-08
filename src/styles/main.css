@@ -167,7 +167,7 @@ img { display: block; max-width: 100%; }
   color: var(--wine);
 }
 .letter-couple img { width: clamp(1.4rem, 5vw, 2.9rem); height: auto; }
-.letter-couple h3 { font: 400 clamp(.92rem, 3.2vw, 1.7rem)/1.8 var(--names); }
+.letter-couple h3, .family-grid p { font: 400 clamp(.92rem, 3.2vw, 1.7rem)/1.8 var(--names); }
 .family-grid {
   display: grid; row-gap: .75rem; column-gap: clamp(1.5rem, 8vw, 5rem); margin-bottom: 1.4rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
@@ -175,7 +175,7 @@ img { display: block; max-width: 100%; }
 }
 .family-bride { justify-self: end; }
 .family-grid p, .family-grid p + p { margin: 0; }
-.family-grid p { color: var(--wine); font-family: var(--names); font-weight: 400; }
+.family-grid p { color: var(--wine); }
 .family-title { font-family: "Noto Serif Khmer", var(--serif); }
 .couple-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); position: relative; gap: clamp(.8rem, 8vw, 7rem); max-width: 49rem; margin-inline: auto; }
 .portrait { border: 1px solid var(--gold); padding: .32rem; border-radius: 48% 48% 0 0 / 31% 31% 0 0; overflow: hidden; }
@@ -289,7 +289,18 @@ address { font-style: normal; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: start; gap: .65rem; margin-top: 1rem; }
 .copy-control span { display: block; margin-top: .2rem; }
 .gift-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
-.gift-grid article { border: 1px solid var(--gold); padding: 1rem; }
+.gift-grid article {
+  display: grid; align-content: center; text-align: center;
+  min-height: clamp(20rem, 44vw, 29rem);
+  border: 1px solid var(--gold); padding: clamp(1.25rem, 4vw, 2.5rem) 1rem;
+  color: var(--ivory); background-color: var(--wine);
+  background-image: linear-gradient(180deg, #210e15db, #210e156b 48%, #210e151a 76%), url('/assets/images/qr/gift-background.webp');
+  background-position: center, center 76%; background-size: cover; background-repeat: no-repeat;
+}
+.gift-grid article h3 { color: var(--champagne); }
+.gift-grid .outline { color: var(--ivory); border-color: var(--gold); background: var(--wine); }
+.gift-grid .outline:hover { color: var(--wine); background: var(--champagne); }
+.gift-grid :focus-visible { outline-color: var(--champagne); }
 .rsvp form { max-width: 30rem; margin: auto; text-align: start; }
 .rsvp fieldset { display: grid; gap: .35rem; }
 .rsvp label { margin-top: .4rem; }

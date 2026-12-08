@@ -3,7 +3,7 @@ import { computed, onUnmounted, ref } from 'vue'
 import { wedding } from '../../data/wedding'
 import SectionTitle from '../common/SectionTitle.vue'
 defineProps<{ guest: string }>()
-const endpoint = (import.meta.env.VITE_RSVP_ENDPOINT || wedding.rsvp.endpoint || '').trim()
+const endpoint = import.meta.env.VITE_RSVP_ENDPOINT?.trim() || wedding.rsvp.endpoint?.trim()
 const attendance = ref('')
 const status = ref<'idle' | 'loading' | 'success' | 'error'>('idle')
 const attending = computed(() => attendance.value === 'yes')
@@ -58,7 +58,10 @@ onUnmounted(() => controller?.abort())
         <button class="button" type="submit">{{ status === 'loading' ? 'កំពុងផ្ញើ…' : 'បញ្ជាក់ការចូលរួម' }}</button>
       </fieldset>
       <p v-if="status === 'success'" role="status">យើងខ្ញុំបានទទួលការបញ្ជាក់របស់អ្នក។ សូមអរគុណ!</p>
-      <p v-if="status === 'error'" role="alert">មិនអាចបញ្ជាក់ថាបានទទួលសារ។ សូមព្យាយាមម្តងទៀត។</p>
+      <template v-if="status === 'error'">
+        <p role="alert">មិនអាចបញ្ជាក់ថាបានទទួលសារ។ សូមព្យាយាមម្តងទៀត។</p>
+        <a v-if="wedding.contact" class="button outline" :href="wedding.contact.url">{{ wedding.contact.label }}</a>
+      </template>
     </form>
     <a v-else-if="wedding.contact" class="button outline" :href="wedding.contact.url">{{ wedding.contact.label }}</a>
   </section>

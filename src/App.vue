@@ -46,10 +46,10 @@ function open(withMusic: boolean) {
       <HeroSection />
       <InvitationLetter :guest="guest" />
       <CoupleSection />
-      <CountdownSection />
       <AgendaSection />
       <GallerySection />
       <LocationSection />
+      <CountdownSection />
       <GiftSection />
       <RSVPSection :guest="guest" />
     </main>
